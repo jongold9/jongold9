@@ -2,7 +2,7 @@
 
 I build infrastructure that is described in code, tested in CI and easy to roll back.
 
-| Project | What it shows |
+|    Project.   | What it shows |
 |---|---|
 | [devops-platform](https://github.com/jongold9/devops-platform) | One service from code to a monitored deployment: Terraform (AWS), Ansible, k3s, Helm, Prometheus, Grafana, GitHub Actions. The cluster admits only signed images, and CI attacks it to prove that |
 | [gitops-argocd](https://github.com/jongold9/gitops-argocd) | Argo CD running dev and prod from git: promotion by pull request, self-healing, rollback with `git revert` |
