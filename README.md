@@ -1,7 +1,5 @@
 ### DevOps Engineer
 
-Open to remote work.
-
 I run Kubernetes with GitOps and automate servers with Terraform and Ansible. My infrastructure is described in code, tested in CI and easy to roll back.
 
 | Project | What it shows |
