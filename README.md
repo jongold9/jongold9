@@ -9,5 +9,6 @@ I build infrastructure that is described in code, tested in CI and easy to roll 
 | [docker-nginx-min](https://github.com/jongold9/docker-nginx-min) | A 224 KB nginx image: static build on `scratch`, non-root, signed, scanned weekly, tested on amd64 and arm64 |
 | [ansible-server-baseline](https://github.com/jongold9/ansible-server-baseline) | A fresh Ubuntu 24.04 server becomes a hardened, monitored web host: SSH, nftables with automatic rollback, fail2ban, node_exporter |
 | [linux-ops-scripts](https://github.com/jongold9/linux-ops-scripts) | Bash and Python for live Ubuntu servers: Cloudflare ranges in nginx and ufw, a 22.04 to 24.04 upgrade without losing SSH, WordPress integrity checks |
+| [cloudflare-toolkit](https://github.com/jongold9/cloudflare-toolkit) | Cache purge, DNS and WAF changes for many Cloudflare domains at once: dry run by default, checked against the official API schema |
 
 Every project runs locally with one or two commands and is tested end to end in CI.
